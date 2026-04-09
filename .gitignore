@@ -1,0 +1,4 @@
+node_modules/
+dist/
+Microsoft/
+.DS_Store
